@@ -1,0 +1,22 @@
+{% extends "employe/base.html" %}
+
+{% block content %}
+<div class="max-w-md mx-auto bg-white p-8 rounded-3xl shadow-2xl border border-gray-100 mt-16 text-center">
+    <h2 class="text-2xl font-bold text-gray-800 mb-6">Confirmer la suppression</h2>
+    <p class="text-gray-600 mb-6">Voulez-vous vraiment supprimer l'employé <strong>{{ employe.nom }}</strong> ?</p>
+
+    <form method="POST">
+        {% csrf_token %}
+        <div class="flex justify-center gap-4">
+            <button type="submit"
+                class="bg-red-500 hover:bg-red-600 text-white font-bold py-2 px-6 rounded-lg transition transform hover:scale-105">
+                Supprimer
+            </button>
+            <a href="{% url 'liste_employe' %}"
+                class="bg-gray-300 hover:bg-gray-400 text-gray-800 font-bold py-2 px-6 rounded-lg transition transform hover:scale-105">
+                Annuler
+            </a>
+        </div>
+    </form>
+</div>
+{% endblock %}

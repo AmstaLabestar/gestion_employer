@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gestion Employé</title>
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="min-h-screen bg-gray-100 font-sans">
+
+  <!-- Barre de navigation simple -->
+  <nav class="bg-white shadow-md">
+    <div class="max-w-6xl mx-auto px-4 py-4 flex justify-between items-center">
+      <h1 class="text-xl font-bold text-gray-800">Gestion Employé</h1>
+      <div>
+        <a href="#" class="text-gray-700 hover:text-gray-900 font-medium px-3">Accueil</a>
+        <a href="#" class="text-gray-700 hover:text-gray-900 font-medium px-3">Employés</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Contenu principal -->
+  <main class="max-w-6xl mx-auto p-6">
+    {% block content %}
+    {% endblock %}
+  </main>
+
+  <!-- Footer simple -->
+  <footer class="bg-white shadow-inner mt-12">
+    <div class="max-w-6xl mx-auto px-4 py-4 text-center text-gray-500 text-sm">
+      &copy; {{ year }} Gestion Employé. Tous droits réservés.
+    </div>
+  </footer>
+
+</body>
+</html>
